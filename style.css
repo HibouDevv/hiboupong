@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: #fff;
+    text-align: center;
+}
+
+#gameContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    position: relative;
+}
+
+canvas {
+    background: #111;
+    border: 3px solid #fff;
+    border-radius: 10px;
+    display: block;
+}
+
+#difficultyButtons {
+    margin-bottom: 15px;
+}
+
+#difficultyButtons button {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    margin: 0 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#difficultyButtons button:hover {
+    background: #666;
+}
+
+#winOverlay {
+    position: absolute;
+    left: 0; top: 0;
+    width: 800px;
+    height: 500px;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+
+#winBox {
+    background: #333;
+    color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #000;
+    text-align: center;
+    min-width: 280px;
+}
+
+#winBox button {
+    font-size: 18px;
+    background: #08f;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#winBox button:hover {
+    background: #44f;
+}
+
+#modeSelectOverlay {
+    position: fixed;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+#modeSelectBox {
+    background: #333;
+    color: #fff;
+    padding: 40px 50px;
+    border-radius: 14px;
+    box-shadow: 0 0 20px #000;
+    text-align: center;
+    min-width: 320px;
+}
+
+#modeSelectBox button {
+    font-size: 20px;
+    background: #08f;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 7px;
+    margin: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#modeSelectBox button:hover {
+    background: #44f;
+}
