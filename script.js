@@ -80,7 +80,7 @@ singlePlayerBtn.onclick = () => {
     gameMode = "single";
     hideModeSelectOverlay();
     difficultyButtons.style.display = "block";
-    instructions.textContent = "Single Player: Use mouse or arrow keys to control your paddle.";
+    instructions.textContent = "Single Player: Use mouse or arrow keys to control your paddle.\n Get 5 points to win!";
     resetGame();
     setWinOverlaySinglePlayer();
 };
@@ -89,18 +89,18 @@ multiPlayerBtn.onclick = () => {
     gameMode = "multi";
     hideModeSelectOverlay();
     difficultyButtons.style.display = "none";
-    instructions.textContent = "Multiplayer: Left - W/S, Right - Up/Down Arrows.";
+    instructions.textContent = "Multiplayer: Left - W/S, Right - Up/Down Arrows.\n Get 5 points to win!";
     resetGame();
     setWinOverlayMultiplayer();
 };
 
 function setWinOverlaySinglePlayer() {
-    saveWinBtn.textContent = "Restart";
+    saveWinBtn.textContent = "Play Again";
     leftPaddle.speed = MULTI_PADDLE_SPEED;
     rightPaddle.speed = difficultySettings[currentDifficulty].aiSpeed;
 }
 function setWinOverlayMultiplayer() {
-    saveWinBtn.textContent = "Restart";
+    saveWinBtn.textContent = "Play Again";
     leftPaddle.speed = MULTI_PADDLE_SPEED;
     rightPaddle.speed = MULTI_PADDLE_SPEED;
 }
